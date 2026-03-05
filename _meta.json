@@ -1,0 +1,29 @@
+{
+  "slug": "ilang",
+  "name": "I-Lang",
+  "description": "AI 原生压缩协议 - 节省 40-65% token",
+  "version": "1.0.0",
+  "author": {
+    "name": "OpenClaw Team",
+    "github": "https://github.com/openclaw"
+  },
+  "homepage": "https://ilang.ai",
+  "repository": "https://github.com/openclaw/ilang-skills",
+  "tags": [
+    "compression",
+    "token-optimization", 
+    "prompt-engineering",
+    "ai-tools"
+  ],
+  "compatibility": {
+    "claude": ">= 0.2.0",
+    "codex": ">= 1.0",
+    "openclaw": ">= 2024.1"
+  },
+  "features": [
+    "Token 压缩 (40-65%)",
+    "预定义操作符",
+    "模板库",
+    "CLI 工具"
+  ]
+}
